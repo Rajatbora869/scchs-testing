@@ -8,7 +8,7 @@ import { useSession } from 'next-auth/react';
 import { useRouter } from 'next/router';
 
 
-const baseurl = `https://admin.instacertify.com`
+const baseurl = `https://uat.scchs.co.in/`
 
 
 export default function CreateAccount() {

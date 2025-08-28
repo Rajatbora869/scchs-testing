@@ -588,7 +588,8 @@ export default function eventdetail(pageProp) {
                                                         });
                                                         toast.success("Payment completed successfully!")
                                                         closeModal();
-                                                        router.push(`/eventpayment?orderId=${orderId}`);
+                                                        router.push("/");
+                                                        // router.push(`/eventpayment?orderId=${orderId}`);
                                                     }}
                                                     onError={(err) => {
                                                         console.error('PayPal error:', err);
